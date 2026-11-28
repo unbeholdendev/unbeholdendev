@@ -9,4 +9,4 @@ When something I need doesn't exist, or only exists as a service someone could t
 - [unbeholden-lnurl](https://github.com/unbeholdendev/unbeholden-lnurl) is a small Lightning Address server in Go. Payments to you@yourdomain are invoiced by your own LND node.
 - [lnrecc](https://github.com/unbeholdendev/lnrecc) sends recurring Lightning payments from your LND node, on a cron schedule.
 
-The rest is on [Built](https://unbeholden.dev/built). I write about running all of it at [unbeholden.dev](https://unbeholden.dev), and my [CV](https://unbeholden.dev/cv) is there too.
+The rest is on the [Work](https://unbeholden.dev/work) page. I write about running all of it at [unbeholden.dev](https://unbeholden.dev), and my [CV](https://unbeholden.dev/cv) is there too.
